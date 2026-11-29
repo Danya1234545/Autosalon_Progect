@@ -1,4 +1,4 @@
-# arm_auto.py
+# arm_auto.py # Добавлен комментарий 
 import sqlite3
 
 class AutoSalonApp:
